@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking - SeGaPa Travel</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="logo">Lombok Explorer</a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="fun-fishing.html">Fun Fishing</a></li>
+          <li><a href="trekking.html">Mountain Trekking</a></li>
+          <li><a href="gili-trip.html">Gili Island Trip</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="menuToggle">&#9776;</div>
+      </div>
+    </nav>
+
+<div class="container">
+  <h2>Form Pemesanan</h2>
+  <form id="bookingForm">
+    <label>Nama Lengkap</label>
+    <input type="text" name="name" required>
+
+    <label>No. WhatsApp</label>
+    <input type="tel" name="phone" placeholder="08xxxxxxxxxx" required>
+
+    <label>Email</label>
+    <input type="email" name="email" placeholder="nama@email.com">
+
+    <label>Pilih Trip</label>
+    <select name="trip" id="tripSelect" required>
+      <option value="">-- Pilih --</option>
+      <option>Fun Fishing</option>
+      <option>Tracking Gunung</option>
+      <option>Trip Pantai</option>
+    </select>
+
+    <label>Tanggal</label>
+    <input type="date" name="date" required>
+
+    <label>Jumlah Peserta</label>
+    <input type="number" name="pax" min="1" value="1" required>
+
+    <label>Catatan</label>
+    <textarea name="notes"></textarea>
+
+    <label><input type="checkbox" id="sendEmail" checked> Kirim juga ke email admin</label><br>
+    <label><input type="checkbox" id="openWA" checked> Kirim ke WhatsApp admin</label><br><br>
+
+    <button type="submit">Kirim</button>
+  </form>
+
+  <div id="result"></div>
+</div>
+
+<script>
+  window.SEGAPA_CONFIG = {
+    ADMIN_WA: "6285955330553",
+    ADMIN_EMAIL: "gilanggmaulana2@gmail.com"
+  };
+</script>
+<script src="assets/js/booking.js"></script>
+</body>
+</html>
